@@ -18,3 +18,4 @@ According to the Preferred order :-
 - [Powerline9k for oh-my-zsh](https://github.com/bhilburn/powerlevel9k/wiki/Install-Instructions#option-2-install-for-oh-my-zsh)
 - [Powerline-Awesome Fonts] (https://github.com/elken/dotfiles/blob/master/.fonts/Inconsolata%2BAwesome.ttf)
 - Choose the `Blinking Cursor` for Cursor
+- [Install the material dark theme] (https://cdn.rawgit.com/stoeffel/material-iterm/1.0.2/stable/material-dark.itermcolors)
