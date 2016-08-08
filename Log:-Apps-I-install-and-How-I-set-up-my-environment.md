@@ -4,8 +4,10 @@ The purpose of this page is to record how I set up on my new workbook. Apps I in
 
 According to the Preferred order :-
 
-#First things first
+##First things first
 - Google Chrome (Browser)
+
+##Setup my Terminal
 - [iterm2](https://www.iterm2.com/downloads.html)
 - [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 
@@ -14,4 +16,5 @@ According to the Preferred order :-
 
 #Install the Powerline theme and Awesome Powerline fonts
 - [Powerline9k for oh-my-zsh](https://github.com/bhilburn/powerlevel9k/wiki/Install-Instructions#option-2-install-for-oh-my-zsh)
-- [Awesome Powerline Fonts] (https://github.com/gabrielelana/awesome-terminal-fonts)
+- [Powerline-Awesome Fonts] (https://github.com/elken/dotfiles/blob/master/.fonts/Inconsolata%2BAwesome.ttf)
+- Choose the `Blinking Cursor` for Cursor
