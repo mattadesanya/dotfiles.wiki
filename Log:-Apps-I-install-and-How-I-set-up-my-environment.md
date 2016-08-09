@@ -4,28 +4,28 @@ The purpose of this page is to record how I set up on my new workbook, in order 
 
 According to the Preferred order :-
 
-# First things first
+## First things first
 - Google Chrome (Browser)
 
-# Setup my Terminal
+## Setup my Terminal
 - [iterm2](https://www.iterm2.com/downloads.html)
 - [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
 - [Install brew](http://brew.sh)
 
-## Setup dot files
+### Setup dot files
 - Clone my dotfile repository and run the setup.sh script
 
-## Install the Powerline theme and Awesome Powerline fonts
+### Install the Powerline theme and Awesome Powerline fonts
 - [Powerline9k for oh-my-zsh](https://github.com/bhilburn/powerlevel9k/wiki/Install-Instructions#option-2-install-for-oh-my-zsh)
 - [Powerline-Awesome Fonts] (https://github.com/elken/dotfiles/blob/master/.fonts/Inconsolata%2BAwesome.ttf)
 
-## Final Tweaks
+### Final Tweaks
 - Choose the `Blinking Cursor` for Cursor
 - [Install the material dark theme] (https://cdn.rawgit.com/stoeffel/material-iterm/1.0.2/stable/material-dark.itermcolors)
 
-# Setup Vim
+## Setup Vim
 - run the ./update_bundles script in ~/.vim directory
 
 
-# Set up the Node Environment
+## Set up the Node Environment
 [Install Node and npm](https://nodejs.org/en/download/)
