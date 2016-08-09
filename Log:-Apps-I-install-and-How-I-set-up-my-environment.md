@@ -24,6 +24,3 @@ According to the Preferred order :-
 
 # Setup Vim
 - run the ./update_bundles script in ~/.vim directory
-- **Clone the vim-material-theme in ~/.vim/bundle**
-
-  `git clone https://github.com/tosinadesanya/vim-material-theme` !to add this to updates_bundles
