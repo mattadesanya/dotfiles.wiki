@@ -26,7 +26,6 @@ According to the Preferred order :-
 # Setup Vim
 - run the ./update_bundles script in ~/.vim directory
 
----
 
 # Set up the Node Environment
 [Install Node and npm](https://nodejs.org/en/download/)
