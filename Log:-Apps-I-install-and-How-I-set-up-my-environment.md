@@ -10,6 +10,7 @@ According to the Preferred order :-
 # Setup my Terminal
 - [iterm2](https://www.iterm2.com/downloads.html)
 - [oh-my-zsh](https://github.com/robbyrussell/oh-my-zsh)
+- [Install brew](http://brew.sh)
 
 ## Setup dot files
 - Clone my dotfile repository and run the setup.sh script
@@ -24,3 +25,5 @@ According to the Preferred order :-
 
 # Setup Vim
 - run the ./update_bundles script in ~/.vim directory
+
+# Set up the Node Environment
