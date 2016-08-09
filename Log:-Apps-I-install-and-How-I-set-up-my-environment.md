@@ -13,8 +13,6 @@ According to the Preferred order :-
 
 ##Setup dot files
 - Clone my dotfile repository and run the setup.sh script
-- **Clone the vim-material-theme in ~/.vim/bundle**
-  git clone https://github.com/jdkanani/vim-material-theme
 
 ##Install the Powerline theme and Awesome Powerline fonts
 - [Powerline9k for oh-my-zsh](https://github.com/bhilburn/powerlevel9k/wiki/Install-Instructions#option-2-install-for-oh-my-zsh)
@@ -24,5 +22,8 @@ According to the Preferred order :-
 - Choose the `Blinking Cursor` for Cursor
 - [Install the material dark theme] (https://cdn.rawgit.com/stoeffel/material-iterm/1.0.2/stable/material-dark.itermcolors)
 
+
 #Setup Vim
 - run the ./update_bundles script in ~/.vim directory
+- **Clone the vim-material-theme in ~/.vim/bundle**
+  git clone https://github.com/jdkanani/vim-material-theme
