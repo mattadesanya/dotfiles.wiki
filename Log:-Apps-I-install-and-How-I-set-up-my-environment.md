@@ -28,4 +28,4 @@ According to the Preferred order :-
 
 
 ## Set up the Node Environment
-[Install Node and npm](https://nodejs.org/en/download/)
+- [Install Node and npm](https://nodejs.org/en/download/)
