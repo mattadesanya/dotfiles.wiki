@@ -26,6 +26,13 @@ According to the Preferred order :-
 ## Setup Vim
 - run the ./update_bundles script in ~/.vim directory
 
+  In addition to running the update_bundles file, I installed the following additional modules (these should go into the update_bundles script and should be edited as soon as the issue is closed):
+  - [vim-material-theme] (https://github.com/tosinadesanya/vim-material-theme.git)
+  - [syntastic](https://github.com/scrooloose/syntastic.git)
+  - [vim-airline](https://github.com/vim-airline/vim-airline)
+  - [vim-airline-themes] (https://github.com/vim-airline/vim-airline-themes)
+  
+
 
 ## Set up the Node Environment
 - [Install Node and npm](https://nodejs.org/en/download/)
