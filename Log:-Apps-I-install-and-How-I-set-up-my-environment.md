@@ -42,5 +42,5 @@ According to the Preferred order :-
 - [Install Sublime Text](https://www.sublimetext.com/)
 - [Install the PackageControl manager] (https://packagecontrol.io/installation)
 - [Install inconsolata] (https://github.com/google/fonts/blob/master/ofl/inconsolata/Inconsolata-Regular.ttf)
-- Install the Material Theme
-- Install SublimeLinter
+- Install the Material theme via Package Control (Cmd + Shift + P)
+- Install SublimeLinter theme via Package Control
