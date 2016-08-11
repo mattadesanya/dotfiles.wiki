@@ -37,3 +37,7 @@ According to the Preferred order :-
 ## Set up the Node Environment
 - [Install Node and npm](https://nodejs.org/en/download/)
 - Install nvm with `brew install nvm`
+
+## Set up Sublime Text
+- [Install Sublime Text](https://www.sublimetext.com/)
+- [Install the PackageControl manager] (https://packagecontrol.io/installation)
