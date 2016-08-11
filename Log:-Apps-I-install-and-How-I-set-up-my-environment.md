@@ -44,4 +44,5 @@ According to the Preferred order :-
 - [Install inconsolata] (https://github.com/google/fonts/blob/master/ofl/inconsolata/Inconsolata-Regular.ttf)
 - Install the Material theme via Package Control (Cmd + Shift + P)
 - Install SublimeLinter theme via Package Control
+- Install SublimeLinter-jshint via Package Control
 - [Install jshint] (http://jshint.com/install/)
