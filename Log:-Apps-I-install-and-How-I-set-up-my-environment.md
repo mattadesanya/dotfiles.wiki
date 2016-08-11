@@ -41,3 +41,4 @@ According to the Preferred order :-
 ## Set up Sublime Text
 - [Install Sublime Text](https://www.sublimetext.com/)
 - [Install the PackageControl manager] (https://packagecontrol.io/installation)
+- [Install inconsolata] (https://github.com/google/fonts/blob/master/ofl/inconsolata/Inconsolata-Regular.ttf)
