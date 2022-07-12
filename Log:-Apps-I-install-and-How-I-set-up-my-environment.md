@@ -17,7 +17,7 @@ According to the Preferred order :-
 
 ### Install the Powerline theme and Awesome Powerline fonts
 - [Powerline9k for oh-my-zsh](https://github.com/bhilburn/powerlevel9k/wiki/Install-Instructions#option-2-install-for-oh-my-zsh)
-- [Powerline-Awesome Fonts] (https://github.com/elken/dotfiles/blob/master/.fonts/Inconsolata%2BAwesome.ttf)
+- [Powerline-Awesome Fonts] (https://github.com/gabrielelana/awesome-terminal-fonts/tree/patching-strategy/patched)
 
 ### Final Tweaks
 - Choose the `Blinking Cursor` for Cursor
@@ -27,7 +27,7 @@ According to the Preferred order :-
 - run the ./update_bundles script in ~/.vim directory
 
   In addition to running the update_bundles file, I installed the following additional modules (these should go into the update_bundles script and should be edited as soon as the issue is closed):
-  - [vim-material-theme] (https://github.com/tosinadesanya/vim-material-theme.git)
+  - [vim-material-theme] (https://github.com/jdkanani/vim-material-theme)
   - [syntastic](https://github.com/scrooloose/syntastic.git)
   - [vim-airline](https://github.com/vim-airline/vim-airline)
   - [vim-airline-themes] (https://github.com/vim-airline/vim-airline-themes)
